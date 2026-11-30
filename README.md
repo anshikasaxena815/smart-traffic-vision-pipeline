@@ -3,7 +3,11 @@
 An end-to-end real-time computer vision pipeline for multi-class vehicle detection, object tracking, directional line-crossing analytics, and automated SQLite event logging.
 
 ## Demo
-*(Demo video will appear here)*
+
+
+
+
+
 
 ## Key Features
 - **Real-Time Detection & Tracking:** Uses **YOLO11** paired with **ByteTrack** to assign persistent IDs and prevent double-counting.
