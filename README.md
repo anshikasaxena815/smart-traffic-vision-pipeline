@@ -7,6 +7,18 @@ An end-to-end real-time computer vision pipeline for multi-class vehicle detecti
 
 
 
+https://github.com/user-attachments/assets/b66bcbe5-ec95-47d3-880c-2d6e09a7888d
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## Key Features
